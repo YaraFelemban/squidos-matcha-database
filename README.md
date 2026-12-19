@@ -45,4 +45,4 @@ MySQL 8, ER modeling, normalization (1NF to 3NF)
 
 ## My role
 
-Team project. I worked on the requirements, ER design, normalization and SQL implementation.
+Team project. I wrote the SQL code: the tables, constraints, test data and queries.
